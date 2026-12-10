@@ -1,39 +1,67 @@
+6Discovery Piscine - AI Fundamentals — 42 Amman
+
 PROGRAMME
 
-Day 1 — Saturday
-- Arrival at Santraginus V.
-- Check in at the accommodation.
-- Explore the nearby beach and enjoy a family dinner.
-Day 2 — Sunday
-- Breakfast.
-- Visit the famous marble-sanded beaches.
-- Enjoy swimming and family activities.
-- Dinner at the accommodation.
-Day 3 — Monday
-- Breakfast.
-- Explore the ocean and discover local sea life.
-- Enjoy a family activity.
-- Dinner together.
-Day 4 — Tuesday
-- Breakfast.
-- Spend the day relaxing at the beach.
-- Enjoy the last evening with the family.
-Day 5 — Wednesday
-- Breakfast and check out.
-- Return journey home.
+Day 1 — Saturday (26 December)
+- Depart from Light City at 8 am aboard the Deep Blue regular spaceship.
+- Arrive at Santraginus V at 2 pm.
+- Check in at Seaside Guesthouse.
+- Enjoy the Pink Sand Beach in the afternoon.
+
+Day 2 — Sunday (27 December)
+- Have breakfast at the guesthouse.
+- Visit the Towel Museum (€10 per adult, children free).
+- Spend the afternoon relaxing at the Pink Sand Beach.
+- Enjoy dinner with the family.
+
+Day 3 — Monday (28 December)
+- Have breakfast at the guesthouse.
+- Take the boat trip to meet the singing fish (€15 per adult and €8 per child).
+- Spend the rest of the day enjoying the ocean view.
+
+Day 4 — Tuesday (29 December)
+- Have breakfast at the guesthouse.
+- Enjoy a relaxing day at the Pink Sand Beach.
+- Spend time together as a family.
+- Have dinner and prepare for departure.
+
+Day 5 — Wednesday (30 December)
+- Have breakfast at the guesthouse.
+- Enjoy the last morning on Santraginus V.
+- Check out of the guesthouse.
+- Depart from Santraginus at 4 pm aboard the Deep Blue regular spaceship.
+- Return to Light City.
+
 BUDGET
-Item	Calculation	Amount (€)
-Transport	To be confirmed	—
-Accommodation	4 nights × 4 people	—
-Meals	4 people × 5 days	—
-Activities	To be confirmed	—
-Total	Maximum budget	1,500
+
+| Item | Calculation | Amount (€) |
+|---------------|-------------|------------|
+| Transport | (2 × 180) + (2 × 90) | 540 |
+| Accommodation | 120 × 4 nights | 480 |
+| Meals | (2 × 25 + 2 × 15) × 5 days | 400 |
+| Activities | Towel Museum: (2 × 10) + Boat trip: (2 × 15) + (2 × 8) | 66 |
+| Total | 540 + 480 + 400 + 66 | 1,486 |
 
 CHECKS
-- Confirmed the trip is for 4 people.
-- Confirmed the accommodation is for 4 nights.
-- Checked that the programme covers Saturday to Wednesday.
-- Accommodation prices and availability must be confirmed.
-- Checked that activities are suitable for all family members.
+
+- Family consists of 2 adults and 2 children under 12.
+- The trip takes place from Saturday 26 December to Wednesday 30 December 2026.
+- Accommodation is for 4 nights.
+- Seaside Guesthouse accepts families and offers a family room for 4 people.
+- Breakfast is included in the accommodation price.
+- Big Fish Hotel was excluded because it only accepts adults and children over 12.
+- Wave Campsite was excluded because it is closed for works.
+- Transport prices are return fares: €180 per adult and €90 per child on the Deep Blue.
+- The Deep Blue departs daily at 8 am and arrives at 2 pm.
+- Return departure is at 4 pm on Wednesday.
+- Meals are calculated for all 5 days, including arrival and departure days.
+- Breakfast is not charged separately because it is included in the guesthouse price.
+- The boat trip is scheduled for Monday because it is unavailable on Sunday.
+- The Giant Shrimps water park is excluded on Tuesday because it is closed that day.
+- Discovery dive is excluded because the children's exact ages are unknown and the minimum age is 10.
+- The Towel Museum is open every day.
+- The Pink Sand Beach is free and has lifeguards from 10 am to 6 pm.
+- Fishing is forbidden because Santraginus fish are a protected species.
+- The total budget is €1,486, which is €14 below the maximum budget of €1,500.
 - Checked opening days and closing times.
 - Confirmed that the total budget must not exceed €1,500.
